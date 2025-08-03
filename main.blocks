@@ -1,0 +1,35 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="KIND_SpriteKind" id="-I`,Ty/MeSEr,]OwxyH%">Player</variable><variable type="KIND_SpriteKind" id="?}cEa}|4.^NHE6q~O4va">Projectile</variable><variable type="KIND_SpriteKind" id="aCueiA+r:C_d,Hfo+*C]">Food</variable><variable type="KIND_SpriteKind" id="}_,c$eUD;85od:}f^9;n">Enemy</variable><variable id="*(?5j:7w8Qv`6~fZ0l1H">mySprite</variable><variable id="b5,Dk_c^9)QQYNJfl@/o">apple</variable></variables><block type="pxt-on-start" id="`!b^:Ge-hYD$#{nKgIN~" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="cS_WHiBP4Yny}*d)/IU*"><field name="VAR" id="*(?5j:7w8Qv`6~fZ0l1H">mySprite</field><value name="VALUE"><shadow type="math_number" id="S}H@z1Q0oQ1|*jHrqIy{"><field name="NUM">0</field></shadow><block type="spritescreate" id="YA85:bI-64LnMl|+kp-C"><value name="img"><shadow type="screen_image_picker" id="c}T2/;]n4t5Cnv_m%Msn"><field name="img">img`
+. . . . . . f f f f . . . . . . 
+. . . . f f f 2 2 f f f . . . . 
+. . . f f f 2 2 2 2 f f f . . . 
+. . f f f e e e e e e f f f . . 
+. . f f e 2 2 2 2 2 2 e e f . . 
+. . f e 2 f f f f f f 2 e f . . 
+. . f f f f e e e e f f f f . . 
+. f f e f b f 4 4 f b f e f f . 
+. f e e 4 1 f d d f 1 4 e e f . 
+. . f e e d d d d d d e e f . . 
+. . . f e e 4 4 4 4 e e f . . . 
+. . e 4 f 2 2 2 2 2 2 f 4 e . . 
+. . 4 d f 2 2 2 2 2 2 f d 4 . . 
+. . 4 4 f 4 4 5 5 4 4 f 4 4 . . 
+. . . . . f f f f f f . . . . . 
+. . . . . f f . . f f . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="iT[rH9PZ@dP+h@a@-v$+"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="game_control_sprite" id="#(ZRap*IKnyW2D`lsBww"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="k6/NN`hkwc0bu0/tjrEV"><field name="VAR" id="*(?5j:7w8Qv`6~fZ0l1H">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="zHqcCo4CCY0n2?71yF;N"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="3Y7Fp*H%obt)mL%1I)=2"><field name="speed">100</field></shadow></value><next><block type="variables_set" id="x|Mr|}oM|q6Rs,Rz-+H["><field name="VAR" id="b5,Dk_c^9)QQYNJfl@/o">apple</field><value name="VALUE"><shadow type="math_number" id="7w5P4LnWv9(Y,Y@0MrG~"><field name="NUM">0</field></shadow><block type="spritescreate" id="Zj]C1Fx}($5-FNYK2H2}"><value name="img"><shadow type="screen_image_picker" id="t?cxe$eurw2Y;YdHQtTi"><field name="img">img`
+. . . . . . . e c 7 . . . . . . 
+. . . . e e e c 7 7 e e . . . . 
+. . c e e e e c 7 e 2 2 e e . . 
+. c e e e e e c 6 e e 2 2 2 e . 
+. c e e e 2 e c c 2 4 5 4 2 e . 
+c e e e 2 2 2 2 2 2 4 5 5 2 2 e 
+c e e 2 2 2 2 2 2 2 2 4 4 2 2 e 
+c e e 2 2 2 2 2 2 2 2 2 2 2 2 e 
+c e e 2 2 2 2 2 2 2 2 2 2 2 2 e 
+c e e 2 2 2 2 2 2 2 2 2 2 2 2 e 
+c e e 2 2 2 2 2 2 2 2 2 2 4 2 e 
+. e e e 2 2 2 2 2 2 2 2 2 4 e . 
+. 2 e e 2 2 2 2 2 2 2 2 4 2 e . 
+. . 2 e e 2 2 2 2 2 4 4 2 e . . 
+. . . 2 2 e e 4 4 4 2 e e . . . 
+. . . . . 2 2 e e e e . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="c{9^67z|]eXbO!PTv9%N"><field name="MEMBER">Food</field></shadow></value></block></value></block></next></block></next></block></statement></block><block type="gamecountdownevent" id="w{QOV0/a,O,^M=|1r5cE" x="645" y="135"><statement name="HANDLER"><block type="gameOver2" id="N+C##XSsl~Bl9@YK06aM"><value name="win"><shadow type="toggleWinLose" id="McnYR{@6pj[/JKbmF?Jz"><field name="win">false</field></shadow></value></block></statement></block><block type="spritesoverlap" id="SU~]XTbvOMkDd`m},#*6" x="-17" y="311"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="@%@*ItXGB`r=cqpV@1B{"><mutation duplicateondrag="true" typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="Z!h~A+$C0acAJ}+F:VDo"><field name="MEMBER">Player</field></shadow></value><value name="HANDLER_DRAG_PARAM_otherSprite"><block type="argument_reporter_custom" id="nHi_*!I?3hub_sSfmLc,"><mutation duplicateondrag="true" typename="Sprite"></mutation><field name="VALUE">otherSprite</field></block></value><value name="otherKind"><shadow type="spritekind" id="yF]1Pf%Q_v|{Svu{QTKU"><field name="MEMBER">Food</field></shadow></value><statement name="HANDLER"><block type="hudChangeScoreBy" id="vhj7)juuvCn3sdD+(4:."><value name="value"><shadow type="math_number" id="^or/xlt1a8~W(C%Rh+_{"><field name="NUM">1</field></shadow></value><next><block type="spritesetpos" id="Hb~A/kGK5RML49X.[~Zf"><value name="sprite"><block type="variables_get" id="71ssNr/iQtv=9Rq{^mFK"><field name="VAR" id="b5,Dk_c^9)QQYNJfl@/o">apple</field></block></value><value name="x"><shadow type="positionPicker" id="j/K57iitW7j#k%z(=#[Z"><field name="index">0</field></shadow><block type="device_random" id="t1,(yhawec]s(s*%fdfY"><value name="min"><shadow type="math_number" id="(AD^||^;2Y}2I{)|)-RA"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="POEnQ4uyoskI26c,*6yY"><field name="NUM">160</field></shadow><block type="scenescreenwidth" id="~T)%fWB5Nn7k516EIi:@"></block></value></block></value><value name="y"><shadow type="positionPicker" id="{OeArVS/}Sr;bM67oH4("><field name="index">0</field></shadow><block type="device_random" id="_@|{]7UaITaMJZ@Z/=Ix"><value name="min"><shadow type="math_number" id="9unz]A}A-[4*Lgtg`UA#"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="c]TUJKy6ysUiyfVnS88p"><field name="NUM">120</field></shadow><block type="scenescreenheight" id="n?@d(-s#Nng`4NP4_by0"></block></value></block></value><next><block type="gamecountdown" id="!)g#C`w5p]!vuj$$q|8Q"><value name="duration"><shadow type="math_number" id="i[Nwyd#I=Z,/+MMio4mS"><field name="NUM">10</field></shadow></value></block></next></block></next></block></statement></block></xml>
